@@ -47,7 +47,12 @@ status: "ONLINE // BUILDING_THE_FUTURE"
 ### 📡 `>_` 遥测数据与语言分布 // `TELEMETRY`
 
 <div align="center">
-  <img src="./assets/metrics-overview.svg" alt="GitHub Metrics" />
+  <img src="./assets/metrics-header.svg" alt="GitHub Metrics Header & Languages" />
+</div>
+
+<div align="center">
+  <img src="./assets/metrics-isocalendar.svg" alt="3D Isocalendar & Coding Habits" />
+  <img src="./assets/metrics-activity.svg" alt="Recent Activity & Stargazers" />
 </div>
 
 ---
