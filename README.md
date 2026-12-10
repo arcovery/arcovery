@@ -13,7 +13,9 @@
   <img src="https://img.shields.io/github/followers/arcovery?label=FOLLOWERS&style=for-the-badge&color=00f0ff&labelColor=0d0221" alt="Followers" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+</div>
 
 ### ⚡ `>_` 个人档案 // `CYBER_PROFILE`
 
@@ -38,12 +40,14 @@ status: "ONLINE // BUILDING_THE_FUTURE"
   </a>
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+</div>
 
 ### 📡 `>_` 遥测数据与语言分布 // `TELEMETRY`
 
 <div align="center">
-  <img src="./assets/metrics-overview.svg" alt="GitHub Metrics" width="100%" />
+  <img src="./assets/metrics-overview.svg" alt="GitHub Metrics" />
 </div>
 
 ---
