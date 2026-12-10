@@ -20,7 +20,6 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-light.svg
             assets/snake-dark.svg?palette=github-dark
 
       - name: Generate Metrics Overview
@@ -30,15 +29,13 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories
           config_timezone: Asia/Shanghai
           config_twemoji: true
+          config_display: columns
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          committer_gist: ""
           config_output: svg
 
       - name: Commit generated assets
