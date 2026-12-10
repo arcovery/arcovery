@@ -22,10 +22,10 @@ jobs:
           outputs: |
             assets/snake-dark.svg?palette=github-dark
 
-      - name: Generate Metrics Overview
+      - name: Generate Metrics Header & Languages
         uses: lowlighter/metrics@latest
         with:
-          filename: assets/metrics-overview.svg
+          filename: assets/metrics-header.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
           template: classic
@@ -38,11 +38,44 @@ jobs:
           plugin_languages_sections: most-used
           config_output: svg
 
+      - name: Generate Metrics Isocalendar & Habits
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-isocalendar.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: ""
+          config_timezone: Asia/Shanghai
+          config_twemoji: true
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          config_output: svg
+
+      - name: Generate Metrics Activity & Stargazers
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-activity.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: ""
+          config_timezone: Asia/Shanghai
+          config_twemoji: true
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_filter: all
+          plugin_stargazers: yes
+          config_output: svg
+
       - name: Commit generated assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          git diff --cached --quiet || git commit -m "chore: update profile metrics and snake SVGs"
+          git diff --cached --quiet || git commit -m "chore: update multi-card profile metrics and snake SVGs"
           git pull --rebase origin main
           git push
